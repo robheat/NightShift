@@ -1,0 +1,9 @@
+{
+  "type": "port_page",
+  "site": "goto.cruises",
+  "topic": "Barcelona cruise port",
+  "priority": 2,
+  "notes": "goto.cruises already has a live page at /ports/barcelona; write a fuller version to compare with it.",
+  "created": "2026-12-17T13:20:08Z",
+  "example": true
+}

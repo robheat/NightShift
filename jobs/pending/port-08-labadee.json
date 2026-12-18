@@ -1,0 +1,9 @@
+{
+  "type": "port_page",
+  "site": "goto.cruises",
+  "topic": "Labadee, Haiti (Royal Caribbean private destination)",
+  "priority": 1,
+  "notes": "goto.cruises already has a live page at /ports/labadee; write a fuller version to compare with it.",
+  "created": "2026-12-17T13:20:07Z",
+  "example": true
+}

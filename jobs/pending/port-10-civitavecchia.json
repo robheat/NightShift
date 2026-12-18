@@ -1,0 +1,9 @@
+{
+  "type": "port_page",
+  "site": "goto.cruises",
+  "topic": "Civitavecchia (port for Rome) cruise port",
+  "priority": 2,
+  "notes": "goto.cruises already has a live page at /ports/civitavecchia; write a fuller version to compare with it.",
+  "created": "2026-12-17T13:20:09Z",
+  "example": true
+}

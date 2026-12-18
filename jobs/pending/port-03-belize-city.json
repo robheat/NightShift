@@ -1,0 +1,9 @@
+{
+  "type": "port_page",
+  "site": "goto.cruises",
+  "topic": "Belize City cruise port (tender port)",
+  "priority": 1,
+  "notes": "goto.cruises already has a live page at /ports/belize-city; write a fuller version to compare with it.",
+  "created": "2026-12-17T13:20:02Z",
+  "example": true
+}

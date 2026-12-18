@@ -1,0 +1,9 @@
+{
+  "type": "port_page",
+  "site": "goto.cruises",
+  "topic": "Antigua (St. John's) cruise port",
+  "priority": 1,
+  "notes": "goto.cruises already has a live page at /ports/antigua; write a fuller version to compare with it.",
+  "created": "2026-12-17T13:20:05Z",
+  "example": true
+}

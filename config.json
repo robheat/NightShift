@@ -1,0 +1,21 @@
+{
+  "model": "claude-sonnet-5-5",
+  "temperature": 0.6,
+  "margin_diem": 0.25,
+  "margin_pct": 0.05,
+  "window_minutes": 120,
+  "stop_minutes_before_reset": 5,
+  "max_jobs_per_run": 25,
+  "max_diem_per_run": null,
+  "max_completion_tokens": {},
+  "sites": {
+    "goto.cruises": {
+      "about": "a cruise travel site with guides to cruise ports and cruise ships",
+      "voice": "Practical and warm, written by someone who has cruised since 1996 on more than six cruise lines. Help readers plan a port day or pick a ship."
+    },
+    "jupiter.com": {
+      "about": "a local events and business directory for Jupiter, Florida",
+      "voice": "Local, friendly and useful for residents and visitors. Specific about places in and around Jupiter, FL."
+    }
+  }
+}

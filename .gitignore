@@ -1,0 +1,7 @@
+.env
+logs/
+drafts/
+jobs/done/
+jobs/failed/
+__pycache__/
+*.pyc
